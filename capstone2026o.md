@@ -22,9 +22,11 @@ Beberapa file penting:
   12. (2026/10/21) [Google form: Pengumpulan Dokumen Wawancara, Design Thinking, dan Proposal](https://forms.gle/n1GiJy3LuC2qfacc7)
   13. (2026/10/21) [Format Lembar Pengesahan](https://docs.google.com/document/d/1kLsmTvSPA_DNyyn1usPBvUeQHdm8zKTf/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
   14. (2026/10/28) [Format dokumen PRE-2: Perancangan](https://docs.google.com/document/d/1B2qR89cHlHg6vjSv6XkQaFVwt0jCxA8J/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
+  15. (2026/11/20) [Format dokumen PRE-3: Perancangan](https://docs.google.com/document/d/1U8QkolDuBHTQlko94eUDULE38rwJPUfO/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
 
 Beberapa referensi: 
   1. (2026/09/02) [Majalah Capstone 2025-2026 Genap](https://drive.google.com/file/d/11Xkpp_guSGJL1Ii8z0rTYPiGr_ww2FzZ/view?usp=sharing)
   2. (2026/09/02) [Contoh Surat Permohonan Survei/_Interview_ Kunjungan](https://drive.google.com/file/d/18rpfs4NTfLjXzKKaKlMSZERn4aQTFv2g/view?usp=sharing)
   3. (2026/09/28) [Contoh Proposal (versi lama)](https://drive.google.com/file/d/1nd69AhbHW_EpA31dzLNMwa8z5WAjWQ3J/view?usp=drive_link)
   4. (2026/09/28) [Contoh Spesifikasi (versi lama)](https://drive.google.com/file/d/1RVokZMfny4TptWfdVIUi-AuRcLJdaP12/view?usp=drive_link)
+  5. (2026/11/20) [Contoh Implementasi (versi lama)](https://drive.google.com/file/d/1O2wlLyNTfLi_Tm-mF9W5kKqGxIW_ZmHF/view?usp=drive_link)
