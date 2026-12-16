@@ -22,7 +22,7 @@ Beberapa file penting:
   12. (2026/10/21) [Google form: Pengumpulan Dokumen Wawancara, Design Thinking, dan Proposal](https://forms.gle/n1GiJy3LuC2qfacc7)
   13. (2026/10/21) [Format Lembar Pengesahan](https://docs.google.com/document/d/1kLsmTvSPA_DNyyn1usPBvUeQHdm8zKTf/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
   14. (2026/10/28) [Format dokumen PRE-2: Perancangan](https://docs.google.com/document/d/1B2qR89cHlHg6vjSv6XkQaFVwt0jCxA8J/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
-  15. (2026/11/20) [Format dokumen PRE-3: Perancangan](https://docs.google.com/document/d/1U8QkolDuBHTQlko94eUDULE38rwJPUfO/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
+  15. (2026/11/20) [Format dokumen PRE-3: Implementasi dan Pengujian](https://docs.google.com/document/d/1U8QkolDuBHTQlko94eUDULE38rwJPUfO/edit?usp=drive_link&ouid=102967695391942251252&rtpof=true&sd=true)
   16. (2026/12/16) [Google drive: Pengisian HKI](https://drive.google.com/drive/folders/14lw7XSymzxkj_a86MBt15ZNOLuFuuT4r)
 
 Beberapa referensi: 
